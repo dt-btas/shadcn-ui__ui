@@ -88,7 +88,7 @@
     "cosmiconfig": "^9.0.0",
     "dedent": "^1.6.0",
     "deepmerge": "^4.3.1",
-    "diff": "^8.0.2",
+    "diff": "^8.0.3",
     "execa": "^9.6.0",
     "fast-glob": "^3.3.3",
     "fs-extra": "^11.3.1",
@@ -117,7 +117,7 @@
     "@types/prompts": "^2.4.9",
     "@types/stringify-object": "^4.0.5",
     "rimraf": "^6.0.1",
-    "tsup": "^8.5.0",
+    "tsup": "^8.5.1",
     "type-fest": "^4.41.0",
     "typescript": "^5.9.2"
   }
